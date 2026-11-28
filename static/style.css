@@ -1,6 +1,8 @@
 
+/* =================================
    SHARMA PAINTING CONTRACTS
    Main Website Stylesheet
+================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
@@ -384,4 +386,19 @@ footer span {
     .gallery-container img {
         height: 240px;
     }
+}
+.contact-details {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #ffffff !important;
+    font-size: 16px;
+    margin-top: 30px;
+    line-height: 2.2;
+}
+
+.contact-details p {
+    display: block !important;
+    color: #ffffff !important;
+    margin: 8px 0;
 }
